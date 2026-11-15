@@ -5,6 +5,7 @@
 - Added Krea 2 Raw Sampling Shift node (resolution-dependent or manual shift for Krea 2 Raw)
 - Added Dual Resolution Selector node (base and final resolution for one aspect ratio)
 - Krea 2 nodes and Dual Resolution Selector cloned from krea2-twostage-sampler by Auryg (MIT)
+- Increased max resolution in Resolution Selector node.
 
 1.0.64
 - Added Klein & Qwen Edit Align node (SIFT homography alignment + background colour match for edit-model output)

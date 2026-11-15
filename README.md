@@ -311,12 +311,12 @@ A collection of utility / quality-of-life nodes for ComfyUI - Probably only usef
 > <details>
 >   <summary>ℹ️ <i>See More Information</i></summary>
 >
->   A clone of ComfyUI's built-in V3 `ResolutionSelector` node, with a finer-grained `megapixels` step (0.01 instead of 0.1) and the resolution displayed directly on the node after execution.
+>   A clone of ComfyUI's built-in V3 `ResolutionSelector` node, with a finer-grained `megapixels` step (0.01 instead of 0.1), a higher `megapixels` max (60 instead of 16) and the resolution displayed directly on the node after execution.
 >
 >   **Inputs:**
 >
 >   - `aspect_ratio`: The target aspect ratio (e.g. `1:1 (Square)`, `16:9 (Widescreen)`)
->   - `megapixels`: Target total megapixels (default: 1.0, range: 0.1–16.0)
+>   - `megapixels`: Target total megapixels (default: 1.0, range: 0.1–60.0)
 >   - `multiple`: Rounds the result to the nearest multiple of this value (default: 8)
 >
 >   **Outputs:**
