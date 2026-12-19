@@ -1,3 +1,6 @@
+1.0.66
+- Increased max megapixels in Resolution Selector node to 100 (was 60)
+
 1.0.65
 - Added Prompt Library node (visual library of saved prompts with optional example images)
 - Added Krea 2 Two-Stage Sampler and Krea 2 Three-Stage Sampler nodes (sigma-locked multi-model

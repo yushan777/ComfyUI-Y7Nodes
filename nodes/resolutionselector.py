@@ -3,7 +3,7 @@
 # - megapixels step is 0.01 instead of 0.1, to accommodate MiniMax H3's recommended/max
 #   resolution of 0.98 megapixels (1344x768)
 # - width and height are also displayed on the node itself
-# - megapixels max is 60.0 instead of 16.0
+# - megapixels max is 100.0
 
 import math
 from enum import Enum
@@ -54,7 +54,7 @@ class Y7Nodes_ResolutionSelector(io.ComfyNode):
                     "megapixels",
                     default=1.0,
                     min=0.1,
-                    max=60.0,
+                    max=100.0,
                     step=0.01,
                     tooltip="Target total megapixels. 1.0 MP ≈ 1024x1024 for square.",
                 ),
